@@ -1,0 +1,5 @@
+{
+  "zones": [
+    {"id": "park-only", "type": "parkZone", "lat": 47.576, "lng": -122.156, "headings": [], "speedLimitMph": 15}
+  ]
+}
