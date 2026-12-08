@@ -7,6 +7,8 @@ from __future__ import annotations
 
 import io
 import json
+import os
+import stat
 import sys
 import tempfile
 import unittest
@@ -193,6 +195,23 @@ class BuildSiteTests(unittest.TestCase):
         self.assertEqual((v1["version"], v1["generatedAt"]), (v2["version"], v2["generatedAt"]))
         self.assertEqual(v1_count, 5)
         self.assertEqual(leftovers, [])
+
+    def test_published_files_are_world_readable(self):
+        """GitHub Pages rejects files others can't read (deployment_perms_error); mkstemp alone makes them 0600."""
+        data = load_valid(ZONES_MAIN)
+        old_umask = os.umask(0o077)  # strictest likely umask: nothing for group/others by default
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                v2_path, v1_path, _ = build.build_site(data, Path(tmp) / "site", VERSION)
+                for path in (v2_path, v1_path):
+                    mode = path.stat().st_mode
+                    with self.subTest(path=path.name):
+                        self.assertEqual(stat.S_IMODE(mode), 0o644)
+                        self.assertTrue(mode & stat.S_IRGRP and mode & stat.S_IROTH)
+                    with self.subTest(directory=path.parent.name):
+                        self.assertEqual(stat.S_IMODE(path.parent.stat().st_mode), 0o755)
+        finally:
+            os.umask(old_umask)
 
     def test_v2_output_omits_provenance_fields(self):
         data = load_valid(FIXTURES / "valid_all_types.json")

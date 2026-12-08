@@ -277,11 +277,15 @@ def to_v2(zones: list[Zone]) -> list[Zone]:
 
 
 def _write_atomically(path: Path, body: dict[str, Any]) -> None:
+    """Write via a temp file + rename. GitHub Pages needs world-readable files, so the published file is 0644 and
+    its directory 0755 whatever the umask (mkstemp alone would leave the file 0600)."""
     path.parent.mkdir(parents=True, exist_ok=True)
+    os.chmod(path.parent, 0o755)
     fd, tmp = tempfile.mkstemp(dir=path.parent, prefix=f".{path.name}.", suffix=".tmp")
     try:
         with os.fdopen(fd, "w", encoding="utf-8") as f:
             f.write(json.dumps(body, indent=1) + "\n")
+            os.fchmod(f.fileno(), 0o644)
         os.replace(tmp, path)
     except BaseException:
         Path(tmp).unlink(missing_ok=True)
