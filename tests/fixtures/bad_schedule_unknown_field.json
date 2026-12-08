@@ -1,0 +1,5 @@
+{
+  "zones": [
+    {"id": "test-zone", "type": "speedCamera", "lat": 47.57, "lng": -122.15, "headings": [], "speedLimitMph": 30, "schedule": {"timeZone": "America/Los_Angeles", "windows": [{"days": [1, 2, 3, 4, 5], "start": "07:00", "end": "09:30"}], "holidays": []}}
+  ]
+}
