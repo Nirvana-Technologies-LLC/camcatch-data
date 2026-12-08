@@ -1,0 +1,9 @@
+{
+  "zones": [
+    {"id": "bel-newport-way", "type": "speedCamera", "name": "Newport Way", "lat": 47.570359, "lng": -122.150065, "headings": [], "speedLimitMph": 30, "enforced": true},
+    {"id": "bel-150th-ave", "type": "speedCamera", "name": "150th Ave", "lat": 47.574264394461046, "lng": -122.14057566745896, "headings": [], "speedLimitMph": 30, "enforced": true},
+    {"id": "bel-highland-dr", "type": "speedCamera", "name": "Highland Dr", "lat": 47.56162650209918, "lng": -122.14679420180265, "headings": [], "speedLimitMph": 30, "enforced": true},
+    {"id": "bel-somerset-blvd", "type": "speedCamera", "name": "Somerset Blvd", "lat": 47.56285877458129, "lng": -122.15347122352368, "headings": [], "speedLimitMph": 30, "enforced": true},
+    {"id": "bel-somerset-blvd-se", "type": "speedCamera", "name": "Somerset Blvd SE", "lat": 47.56989040315501, "lng": -122.15945388562035, "headings": [], "speedLimitMph": 30, "enforced": true}
+  ]
+}
