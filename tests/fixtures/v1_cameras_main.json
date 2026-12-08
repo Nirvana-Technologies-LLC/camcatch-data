@@ -1,0 +1,51 @@
+{
+ "version": 1796691330,
+ "generatedAt": "2026-12-08T00:55:30Z",
+ "cameras": [
+  {
+   "id": "bel-newport-way",
+   "note": "Newport Way",
+   "type": "fixed",
+   "lat": 47.570359,
+   "lng": -122.150065,
+   "speedLimitMph": 30,
+   "headings": []
+  },
+  {
+   "id": "bel-150th-ave",
+   "note": "150th Ave",
+   "type": "fixed",
+   "lat": 47.574264394461046,
+   "lng": -122.14057566745896,
+   "speedLimitMph": 30,
+   "headings": []
+  },
+  {
+   "id": "bel-highland-dr",
+   "note": "Highland Dr",
+   "type": "fixed",
+   "lat": 47.56162650209918,
+   "lng": -122.14679420180265,
+   "speedLimitMph": 30,
+   "headings": []
+  },
+  {
+   "id": "bel-somerset-blvd",
+   "note": "Somerset Blvd",
+   "type": "fixed",
+   "lat": 47.56285877458129,
+   "lng": -122.15347122352368,
+   "speedLimitMph": 30,
+   "headings": []
+  },
+  {
+   "id": "bel-somerset-blvd-se",
+   "note": "Somerset Blvd SE",
+   "type": "fixed",
+   "lat": 47.56989040315501,
+   "lng": -122.15945388562035,
+   "speedLimitMph": 30,
+   "headings": []
+  }
+ ]
+}

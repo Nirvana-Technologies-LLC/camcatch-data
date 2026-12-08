@@ -1,0 +1,14 @@
+{
+  "zones": [
+    {"id": "cam-default-buffer", "type": "speedCamera", "name": "Camera", "lat": 47.57, "lng": -122.15, "headings": [0, 180], "speedLimitMph": 30, "enforced": true, "source": "City of Bellevue", "verifiedAt": "2026-12-01"},
+    {"id": "cam-explicit-default", "type": "speedCamera", "lat": 47.571, "lng": -122.151, "headings": [], "speedLimitMph": 30, "bufferFt": 100},
+    {"id": "cam-wide-buffer", "type": "speedCamera", "lat": 47.572, "lng": -122.152, "headings": [90], "speedLimitMph": 35, "bufferFt": 250},
+    {"id": "school-always", "type": "schoolZone", "name": "School", "lat": 47.573, "lng": -122.153, "headings": [], "speedLimitMph": 20},
+    {"id": "school-camera", "type": "schoolZone", "name": "School camera", "lat": 47.5735, "lng": -122.1535, "headings": [], "speedLimitMph": 20, "enforced": true},
+    {"id": "school-scheduled", "type": "schoolZone", "name": "School zone - Somerset Elementary", "lat": 47.574, "lng": -122.154, "headings": [], "speedLimitMph": 20, "enforced": true, "schedule": {"timeZone": "America/Los_Angeles", "windows": [{"days": [1, 2, 3, 4, 5], "start": "07:00", "end": "09:30"}, {"days": [1, 2, 3, 4, 5], "start": "14:00", "end": "16:30"}], "validFrom": "2026-09-01", "validUntil": "2027-06-20"}},
+    {"id": "work-overnight", "type": "workZone", "lat": 47.575, "lng": -122.155, "headings": [270], "speedLimitMph": 40, "bufferFt": 500, "schedule": {"timeZone": "UTC", "windows": [{"days": [7], "start": "22:00", "end": "05:00"}], "validFrom": "2026-12-01", "validUntil": "2026-12-01"}},
+    {"id": "park", "type": "parkZone", "lat": 47.576, "lng": -122.156, "headings": [], "speedLimitMph": 15, "bufferFt": 25},
+    {"id": "hospital", "type": "hospitalZone", "lat": 47.577, "lng": -122.157, "headings": [], "speedLimitMph": 20},
+    {"id": "reduced", "type": "reducedSpeed", "lat": 47.578, "lng": -122.158, "headings": [], "speedLimitMph": 25, "schedule": {"timeZone": "America/Argentina/Buenos_Aires", "windows": [{"days": [6, 7], "start": "00:00", "end": "23:59"}]}}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "zones": [
+    {"id": "test-zone", "type": "speedCamera", "lat": 47.57, "lng": -122.15, "headings": [], "speedLimitMph": 30}
+  ]
+}
